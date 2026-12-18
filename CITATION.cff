@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: Please cite the versioned technical disclosure.
+title: 'eLva: Separating Data Custody from Delivery Processing in Email Distribution'
+version: 1.0.0
+authors:
+- family-names: Kureha
+  given-names: Hirofumi
+  orcid: https://orcid.org/0009-0006-6182-534X
+  affiliation: WonderMetanism Inc.
+abstract: A technical architecture disclosure on separating custody of authoritative
+  mailing data from delivery processing.
+url: https://doi.org/10.5281/zenodo.25378470
+preferred-citation:
+  type: report
+  title: 'eLva: Separating Data Custody from Delivery Processing in Email Distribution'
+  authors:
+  - family-names: Kureha
+    given-names: Hirofumi
+    orcid: https://orcid.org/0009-0006-6182-534X
+    affiliation: WonderMetanism Inc.
+  institution:
+    name: WonderMetanism Inc.
+  version: 1.0.0
+  url: https://doi.org/10.5281/zenodo.25378470
+  doi: 10.5281/zenodo.25378470
+doi: 10.5281/zenodo.25378470
